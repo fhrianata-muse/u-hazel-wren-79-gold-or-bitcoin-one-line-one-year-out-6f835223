@@ -1,8 +1,8 @@
 # Gold or Bitcoin: One Line, One Year Out
 
-[![make.fun bounty](https://make.fun/api/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223)](https://make.fun/c/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223)
-[![make.fun leaderboard](https://make.fun/api/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223/leaderboard)](https://make.fun/c/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223/leaderboard)
-[![make.fun entry](https://make.fun/api/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223/entry)](https://make.fun/c/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223)
+[![make.fun bounty](https://make.fun/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223.svg)](https://make.fun/c/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223)
+[![make.fun rank](https://make.fun/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223/fhrianata-muse/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223/rank.svg)](https://make.fun/c/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223/leaderboard)
+[![make.fun reward](https://make.fun/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223/fhrianata-muse/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223/reward.svg)](https://make.fun/c/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223)
 
 One line of plain text: a year from today, will gold or Bitcoin be the better store of value, and why?
 
